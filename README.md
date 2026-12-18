@@ -9,7 +9,7 @@ https://github.com/A719689614/Innovate_painter_dev
   5. https://github.com/A719689614/ComfyUI-By-AC_FUNV6.0
   6. https://github.com/A719689614/ComfyUI_AC_FUNV8Beta1
   7. https://github.com/A719689614/ComfyUI-By-AC_FUN_DE
-#  2026-12-18 更新v3.3.30版本 =====
+#  2026-12-18 更新v3.2.30版本 =====
 <img width="1400" height="784" alt="image" src="https://github.com/user-attachments/assets/748b51d2-1a15-4369-be45-d8b583f55487" />
 <img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/bd0fa8e2-c2d2-4ba5-b62b-ede9cc953e45" />
 <img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/3b19c597-b334-4db6-b044-584dd3610393" />
