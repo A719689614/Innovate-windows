@@ -9,6 +9,20 @@ https://github.com/A719689614/Innovate_painter_dev
   5. https://github.com/A719689614/ComfyUI-By-AC_FUNV6.0
   6. https://github.com/A719689614/ComfyUI_AC_FUNV8Beta1
   7. https://github.com/A719689614/ComfyUI-By-AC_FUN_DE
+#  2026-12-18 更新v3.3.30版本 =====
+<img width="1400" height="784" alt="image" src="https://github.com/user-attachments/assets/748b51d2-1a15-4369-be45-d8b583f55487" />
+<img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/bd0fa8e2-c2d2-4ba5-b62b-ede9cc953e45" />
+<img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/3b19c597-b334-4db6-b044-584dd3610393" />
+<img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/04628536-dc0d-4f9c-b811-afa658f47b10" />
+<img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/cbe04d0b-7837-429a-9636-1dd99215b453" />
+<img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/237a1e84-47bd-43c2-9dbb-6752060d06e1" />
+<img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/d5f9dd3c-f7a2-4033-b068-eecab7646bd4" />
+## 更新说明
+ 1. 自适应分辨率UI界面重大更新匹配3K,4K显示器
+ 2. 重构QT部分框架内容，更快的工作流模式和工作台操作
+ 3. 剔除大量冗余功能和内容，更加轻量化的自定义工作流界面
+ 4. 仅保留初期SD1.5模型的出图界面剩余高级功能全部整合在[智能]，自定义工作流，模型预设，本地或云端部署，更换自定义模型等
+  
 
 #  2026-11-23 更新v2.5.30版本 =====
  1. 优化图像加载速度
