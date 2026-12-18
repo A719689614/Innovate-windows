@@ -17,6 +17,7 @@ https://github.com/A719689614/Innovate_painter_dev
 <img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/cbe04d0b-7837-429a-9636-1dd99215b453" />
 <img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/237a1e84-47bd-43c2-9dbb-6752060d06e1" />
 <img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/d5f9dd3c-f7a2-4033-b068-eecab7646bd4" />
+
 ## 更新说明
  1. 自适应分辨率UI界面重大更新匹配3K,4K显示器
  2. 重构QT部分框架内容，更快的工作流模式和工作台操作
