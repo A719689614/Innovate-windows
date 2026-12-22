@@ -13,6 +13,7 @@ https://github.com/A719689614/Innovate_painter_dev
 #  2026-12-22 更新v3.3.31版本 =====
 <img width="1613" height="847" alt="image" src="https://github.com/user-attachments/assets/3e270e88-399b-47ed-b181-0de32937b3e3" />
 <img width="1676" height="847" alt="image" src="https://github.com/user-attachments/assets/1873010e-a880-447b-b017-f7dd0cbe2c21" />
+<img width="1678" height="847" alt="image" src="https://github.com/user-attachments/assets/7d3fab8a-a167-4b98-b0f8-541afa8859d2" />
 
 ## 更新说明
   1. 增加终端代码运行高亮
