@@ -9,6 +9,17 @@ https://github.com/A719689614/Innovate_painter_dev
   5. https://github.com/A719689614/ComfyUI-By-AC_FUNV6.0
   6. https://github.com/A719689614/ComfyUI_AC_FUNV8Beta1
   7. https://github.com/A719689614/ComfyUI-By-AC_FUN_DE
+
+#  2026-12-22 更新v3.3.31版本 =====
+<img width="1613" height="847" alt="image" src="https://github.com/user-attachments/assets/3e270e88-399b-47ed-b181-0de32937b3e3" />
+<img width="1676" height="847" alt="image" src="https://github.com/user-attachments/assets/1873010e-a880-447b-b017-f7dd0cbe2c21" />
+
+## 更新说明
+  1. 增加终端代码运行高亮
+  2. 为新版本预留用户代码调试功能[下个版本更新]
+  3. 优化内核更新响应
+  4. 优化组件更新响应
+
 #  2026-12-18 更新v3.2.30版本 =====
 <img width="1400" height="784" alt="image" src="https://github.com/user-attachments/assets/748b51d2-1a15-4369-be45-d8b583f55487" />
 <img width="1472" height="847" alt="image" src="https://github.com/user-attachments/assets/bd0fa8e2-c2d2-4ba5-b62b-ede9cc953e45" />
