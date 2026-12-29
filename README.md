@@ -12,6 +12,7 @@ https://github.com/A719689614/Innovate_painter_dev
 
 #  2026-12-29 更新v3.3.35版本 =====
 <img width="1560" height="832" alt="image" src="https://github.com/user-attachments/assets/31dcffd9-cfd7-4a68-b55d-4e0a671f0b6a" />
+<img width="1560" height="832" alt="image" src="https://github.com/user-attachments/assets/9022a779-be31-4c0d-b701-8d4e521d9486" />
 
 ## 更新说明
   1. 修复系统监听端口BUG
