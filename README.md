@@ -10,6 +10,15 @@ https://github.com/A719689614/Innovate_painter_dev
   6. https://github.com/A719689614/ComfyUI_AC_FUNV8Beta1
   7. https://github.com/A719689614/ComfyUI-By-AC_FUN_DE
 
+#  2026-12-29 更新v3.3.35版本 =====
+<img width="1560" height="832" alt="image" src="https://github.com/user-attachments/assets/31dcffd9-cfd7-4a68-b55d-4e0a671f0b6a" />
+
+## 更新说明
+  1. 修复系统监听端口BUG
+  2. 优化组件体验
+  3. 增加新功能自定义API图形界面，更友好的编辑模式和自动字段匹配，封装属于你自己的AI功能
+  4. UI界面调整
+
 #  2026-12-22 更新v3.3.31版本 =====
 <img width="1613" height="847" alt="image" src="https://github.com/user-attachments/assets/3e270e88-399b-47ed-b181-0de32937b3e3" />
 <img width="1676" height="847" alt="image" src="https://github.com/user-attachments/assets/1873010e-a880-447b-b017-f7dd0cbe2c21" />
